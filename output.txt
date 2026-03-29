@@ -1,0 +1,319 @@
+[ERROR] COMPILATION ERROR :
+[ERROR] /app/src/main/java/com/roomsync/matching/application/MatchingEngineJobs.java:[3,36] cannot find symbol
+  symbol:   class PreferenceProfile
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/MatchingService.java:[3,36] cannot find symbol
+  symbol:   class MatchScore
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/MatchingService.java:[6,36] cannot find symbol
+  symbol:   class PreferenceProfile
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/PreferenceProfileRepository.java:[10,68] cannot find symbol
+  symbol: class PreferenceProfile
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/PreferenceProfileRepository.java:[11,14] cannot find symbol
+  symbol:   class PreferenceProfile
+  location: interface com.roomsync.matching.domain.PreferenceProfileRepository
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/PreferenceProfileRepository.java:[14,10] cannot find symbol
+  symbol:   class PreferenceProfile
+  location: interface com.roomsync.matching.domain.PreferenceProfileRepository
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScoreRepository.java:[8,61] cannot find symbol
+  symbol: class MatchScore
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScoreRepository.java:[9,14] cannot find symbol
+  symbol:   class MatchScore
+  location: interface com.roomsync.matching.domain.MatchScoreRepository
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[3,36] cannot find symbol
+  symbol:   class Cleanliness
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[4,36] cannot find symbol
+  symbol:   class PetTolerance
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[5,36] cannot find symbol
+  symbol:   class PreferredGender
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[6,36] cannot find symbol
+  symbol:   class SleepSchedule
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[7,36] cannot find symbol
+  symbol:   class SmokingTolerance
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[8,36] cannot find symbol
+  symbol:   class SocialLevel
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[9,36] cannot find symbol
+  symbol:   class VisitorTolerance
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[20,9] cannot find symbol
+  symbol:   class PreferredGender
+  location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[21,9] cannot find symbol
+  symbol:   class Cleanliness
+  location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[22,9] cannot find symbol
+  symbol:   class SleepSchedule
+  location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[23,9] cannot find symbol
+  symbol:   class SocialLevel
+  location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[24,9] cannot find symbol
+  symbol:   class PetTolerance
+  location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[25,9] cannot find symbol
+  symbol:   class SmokingTolerance
+  location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[26,9] cannot find symbol
+  symbol:   class VisitorTolerance
+  location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[14,1] cannot find symbol
+  symbol:   class PreferredGender
+  location: class com.roomsync.matching.application.PreferenceDto.PreferenceDtoBuilder
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceMapper.java:[3,36] cannot find symbol
+  symbol:   class PreferenceProfile
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceMapper.java:[8,25] cannot find symbol
+  symbol:   class PreferenceProfile
+  location: interface com.roomsync.matching.application.PreferenceMapper
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[3,36] cannot find symbol
+  symbol:   class Cleanliness
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[4,36] cannot find symbol
+  symbol:   class PetTolerance
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[5,36] cannot find symbol
+  symbol:   class PreferenceProfile
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[7,36] cannot find symbol
+  symbol:   class PreferredGender
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[8,36] cannot find symbol
+  symbol:   class SleepSchedule
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[9,36] cannot find symbol
+  symbol:   class SmokingTolerance
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[10,36] cannot find symbol
+  symbol:   class SocialLevel
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[11,36] cannot find symbol
+  symbol:   class VisitorTolerance
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[3,36] cannot find symbol
+  symbol:   class Cleanliness
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[4,36] cannot find symbol
+  symbol:   class PetTolerance
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[5,36] cannot find symbol
+  symbol:   class PreferredGender
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[6,36] cannot find symbol
+  symbol:   class SleepSchedule
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[7,36] cannot find symbol
+  symbol:   class SmokingTolerance
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[8,36] cannot find symbol
+  symbol:   class SocialLevel
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[9,36] cannot find symbol
+  symbol:   class VisitorTolerance
+  location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[17,9] cannot find symbol
+  symbol:   class PreferredGender
+  location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[18,18] cannot find symbol
+  symbol:   class Cleanliness
+  location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[19,18] cannot find symbol
+  symbol:   class SleepSchedule
+  location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[20,18] cannot find symbol
+  symbol:   class SocialLevel
+  location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[21,18] cannot find symbol
+  symbol:   class PetTolerance
+  location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[22,18] cannot find symbol
+  symbol:   class SmokingTolerance
+  location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[23,18] cannot find symbol
+  symbol:   class VisitorTolerance
+  location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScorer.java:[16,39] cannot find symbol
+  symbol:   class PreferenceProfile
+  location: class com.roomsync.matching.domain.MatchScorer
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScorer.java:[17,39] cannot find symbol
+  symbol:   class PreferenceProfile
+  location: class com.roomsync.matching.domain.MatchScorer
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScorer.java:[47,39] cannot find symbol
+  symbol:   class PreferredGender
+  location: class com.roomsync.matching.domain.MatchScorer
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScorer.java:[48,39] cannot find symbol
+  symbol:   class PreferredGender
+  location: class com.roomsync.matching.domain.MatchScorer
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScorer.java:[55,47] cannot find symbol
+  symbol:   class PreferredGender
+  location: class com.roomsync.matching.domain.MatchScorer
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceMapper.java:[7,8] No implementation was created for PreferenceMapper due to having a problem in the erroneous element PreferenceProfile. Hint: this often means that some other annotation processor was supposed to process the erroneous element. You can also enable MapStruct verbose mode by setting -Amapstruct.verbose=true as a compilation argument.
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project roomsync: Compilation failure: Compilation failure:
+[ERROR] /app/src/main/java/com/roomsync/matching/application/MatchingEngineJobs.java:[3,36] cannot find symbol
+[ERROR]   symbol:   class PreferenceProfile
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/MatchingService.java:[3,36] cannot find symbol
+[ERROR]   symbol:   class MatchScore
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/MatchingService.java:[6,36] cannot find symbol
+[ERROR]   symbol:   class PreferenceProfile
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/PreferenceProfileRepository.java:[10,68] cannot find symbol
+[ERROR]   symbol: class PreferenceProfile
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/PreferenceProfileRepository.java:[11,14] cannot find symbol
+[ERROR]   symbol:   class PreferenceProfile
+[ERROR]   location: interface com.roomsync.matching.domain.PreferenceProfileRepository
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/PreferenceProfileRepository.java:[14,10] cannot find symbol
+[ERROR]   symbol:   class PreferenceProfile
+[ERROR]   location: interface com.roomsync.matching.domain.PreferenceProfileRepository
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScoreRepository.java:[8,61] cannot find symbol
+[ERROR]   symbol: class MatchScore
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScoreRepository.java:[9,14] cannot find symbol
+[ERROR]   symbol:   class MatchScore
+[ERROR]   location: interface com.roomsync.matching.domain.MatchScoreRepository
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[3,36] cannot find symbol
+[ERROR]   symbol:   class Cleanliness
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[4,36] cannot find symbol
+[ERROR]   symbol:   class PetTolerance
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[5,36] cannot find symbol
+[ERROR]   symbol:   class PreferredGender
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[6,36] cannot find symbol
+[ERROR]   symbol:   class SleepSchedule
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[7,36] cannot find symbol
+[ERROR]   symbol:   class SmokingTolerance
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[8,36] cannot find symbol
+[ERROR]   symbol:   class SocialLevel
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[9,36] cannot find symbol
+[ERROR]   symbol:   class VisitorTolerance
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[20,9] cannot find symbol
+[ERROR]   symbol:   class PreferredGender
+[ERROR]   location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[21,9] cannot find symbol
+[ERROR]   symbol:   class Cleanliness
+[ERROR]   location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[22,9] cannot find symbol
+[ERROR]   symbol:   class SleepSchedule
+[ERROR]   location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[23,9] cannot find symbol
+[ERROR]   symbol:   class SocialLevel
+[ERROR]   location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[24,9] cannot find symbol
+[ERROR]   symbol:   class PetTolerance
+[ERROR]   location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[25,9] cannot find symbol
+[ERROR]   symbol:   class SmokingTolerance
+[ERROR]   location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[26,9] cannot find symbol
+[ERROR]   symbol:   class VisitorTolerance
+[ERROR]   location: class com.roomsync.matching.application.PreferenceDto
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceDto.java:[14,1] cannot find symbol
+[ERROR]   symbol:   class PreferredGender
+[ERROR]   location: class com.roomsync.matching.application.PreferenceDto.PreferenceDtoBuilder
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceMapper.java:[3,36] cannot find symbol
+[ERROR]   symbol:   class PreferenceProfile
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceMapper.java:[8,25] cannot find symbol
+[ERROR]   symbol:   class PreferenceProfile
+[ERROR]   location: interface com.roomsync.matching.application.PreferenceMapper
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[3,36] cannot find symbol
+[ERROR]   symbol:   class Cleanliness
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[4,36] cannot find symbol
+[ERROR]   symbol:   class PetTolerance
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[5,36] cannot find symbol
+[ERROR]   symbol:   class PreferenceProfile
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[7,36] cannot find symbol
+[ERROR]   symbol:   class PreferredGender
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[8,36] cannot find symbol
+[ERROR]   symbol:   class SleepSchedule
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[9,36] cannot find symbol
+[ERROR]   symbol:   class SmokingTolerance
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[10,36] cannot find symbol
+[ERROR]   symbol:   class SocialLevel
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceService.java:[11,36] cannot find symbol
+[ERROR]   symbol:   class VisitorTolerance
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[3,36] cannot find symbol
+[ERROR]   symbol:   class Cleanliness
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[4,36] cannot find symbol
+[ERROR]   symbol:   class PetTolerance
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[5,36] cannot find symbol
+[ERROR]   symbol:   class PreferredGender
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[6,36] cannot find symbol
+[ERROR]   symbol:   class SleepSchedule
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[7,36] cannot find symbol
+[ERROR]   symbol:   class SmokingTolerance
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[8,36] cannot find symbol
+[ERROR]   symbol:   class SocialLevel
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[9,36] cannot find symbol
+[ERROR]   symbol:   class VisitorTolerance
+[ERROR]   location: package com.roomsync.matching.domain
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[17,9] cannot find symbol
+[ERROR]   symbol:   class PreferredGender
+[ERROR]   location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[18,18] cannot find symbol
+[ERROR]   symbol:   class Cleanliness
+[ERROR]   location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[19,18] cannot find symbol
+[ERROR]   symbol:   class SleepSchedule
+[ERROR]   location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[20,18] cannot find symbol
+[ERROR]   symbol:   class SocialLevel
+[ERROR]   location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[21,18] cannot find symbol
+[ERROR]   symbol:   class PetTolerance
+[ERROR]   location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[22,18] cannot find symbol
+[ERROR]   symbol:   class SmokingTolerance
+[ERROR]   location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/application/UpdatePreferenceRequest.java:[23,18] cannot find symbol
+[ERROR]   symbol:   class VisitorTolerance
+[ERROR]   location: class com.roomsync.matching.application.UpdatePreferenceRequest
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScorer.java:[16,39] cannot find symbol
+[ERROR]   symbol:   class PreferenceProfile
+[ERROR]   location: class com.roomsync.matching.domain.MatchScorer
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScorer.java:[17,39] cannot find symbol
+[ERROR]   symbol:   class PreferenceProfile
+[ERROR]   location: class com.roomsync.matching.domain.MatchScorer
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScorer.java:[47,39] cannot find symbol
+[ERROR]   symbol:   class PreferredGender
+[ERROR]   location: class com.roomsync.matching.domain.MatchScorer
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScorer.java:[48,39] cannot find symbol
+[ERROR]   symbol:   class PreferredGender
+[ERROR]   location: class com.roomsync.matching.domain.MatchScorer
+[ERROR] /app/src/main/java/com/roomsync/matching/domain/MatchScorer.java:[55,47] cannot find symbol
+[ERROR]   symbol:   class PreferredGender
+[ERROR]   location: class com.roomsync.matching.domain.MatchScorer
+[ERROR] /app/src/main/java/com/roomsync/matching/application/PreferenceMapper.java:[7,8] No implementation was created for PreferenceMapper due to having a problem in the erroneous element PreferenceProfile. Hint: this often means that some other annotation processor was supposed to process the erroneous element. You can also enable MapStruct verbose mode by setting -Amapstruct.verbose=true as a compilation argument.
+[ERROR] -> [Help 1]
+[ERROR]
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR]
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:tc:postgresql:16:///roomsync
+    driver-class-name: org.testcontainers.jdbc.ContainerDatabaseDriver
+  flyway:
+    enabled: true
+
+sentry:
+  enabled: false
+
+logging:
+  level:
+    root: WARN
+    com.roomsync: INFO
