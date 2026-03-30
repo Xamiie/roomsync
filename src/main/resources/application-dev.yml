@@ -1,26 +1,18 @@
 spring:
-  datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/roomsync}
-    username: ${DB_USERNAME:postgres}
-    password: ${DB_PASSWORD:postgres}
-  data:
-    redis:
-      host: ${REDIS_HOST:localhost}
-      port: ${REDIS_PORT:6379}
-    elasticsearch:
-      uris: ${ELASTICSEARCH_URIS:http://localhost:9200}
-
-springdoc:
-  swagger-ui:
-    enabled: true
+  config:
+    activate:
+      on-profile: dev
 
 logging:
   level:
     root: INFO
     com.roomsync: DEBUG
+    org.springframework.web: INFO
+    org.hibernate.SQL: DEBUG
+
+springdoc:
+  swagger-ui:
+    enabled: true
 
 sentry:
-  enabled: false
-
-cors:
-  allowed-origins: http://localhost:3000
+  dsn: "" # Disabled for dev

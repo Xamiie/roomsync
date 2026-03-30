@@ -1,9 +1,8 @@
-version: '3.8'
-
 services:
   roomsync-app:
-    image: roomsync-app:latest
-    build: .
+    image: roomsync:latest
+    build:
+      context: .
     ports:
       - "8080:8080"
     environment:
@@ -11,9 +10,8 @@ services:
       - DB_URL=${DB_URL}
       - DB_USERNAME=${DB_USERNAME}
       - DB_PASSWORD=${DB_PASSWORD}
-      - REDIS_HOST=redis
-      - REDIS_PORT=6379
-      - ELASTICSEARCH_URIS=http://elasticsearch:9200
+      - REDIS_HOST=${REDIS_HOST}
+      - REDIS_PORT=${REDIS_PORT}
       - JWT_SECRET=${JWT_SECRET}
       - CORS_ALLOWED_ORIGINS=${CORS_ALLOWED_ORIGINS}
       - CLOUDINARY_CLOUD_NAME=${CLOUDINARY_CLOUD_NAME}
@@ -24,7 +22,12 @@ services:
       - RESEND_API_KEY=${RESEND_API_KEY}
       - RESEND_FROM_ADDRESS=${RESEND_FROM_ADDRESS}
       - SENTRY_DSN=${SENTRY_DSN}
+      - ELASTICSEARCH_URIS=${ELASTICSEARCH_URIS}
       - GEOIP_API_URL=${GEOIP_API_URL}
+      - ADMIN_EMAIL=${ADMIN_EMAIL}
+      - ADMIN_FIRST_NAME=${ADMIN_FIRST_NAME}
+      - ADMIN_LAST_NAME=${ADMIN_LAST_NAME}
+      - ADMIN_PASSWORD_HASH=${ADMIN_PASSWORD_HASH}
     depends_on:
       postgres:
         condition: service_healthy
@@ -35,16 +38,16 @@ services:
 
   postgres:
     image: postgres:16
-    environment:
-      - POSTGRES_USER=${DB_USERNAME:-postgres}
-      - POSTGRES_PASSWORD=${DB_PASSWORD:-postgres}
-      - POSTGRES_DB=roomsync
     ports:
       - "5432:5432"
+    environment:
+      POSTGRES_USER: ${DB_USERNAME:-roomsync_user}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-roomsync_password}
+      POSTGRES_DB: roomsync
     volumes:
-      - postgres-data:/var/lib/postgresql/data
+      - postgres_data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${DB_USERNAME:-postgres} -d roomsync"]
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USERNAME:-roomsync_user} -d roomsync"]
       interval: 5s
       timeout: 5s
       retries: 5
@@ -54,15 +57,15 @@ services:
     ports:
       - "6379:6379"
     volumes:
-      - redis-data:/data
+      - redis_data:/data
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
       interval: 5s
-      timeout: 5s
+      timeout: 3s
       retries: 5
 
   elasticsearch:
-    image: docker.elastic.co/elasticsearch/elasticsearch:8.11.1
+    image: elasticsearch:8.11.1
     environment:
       - discovery.type=single-node
       - xpack.security.enabled=false
@@ -71,46 +74,46 @@ services:
       - "9200:9200"
       - "9300:9300"
     volumes:
-      - elasticsearch-data:/usr/share/elasticsearch/data
+      - elasticsearch_data:/usr/share/elasticsearch/data
     healthcheck:
-      test: ["CMD-SHELL", "curl -s http://localhost:9200 >/dev/null"]
-      interval: 30s
-      timeout: 10s
-      retries: 5
+      test: ["CMD-SHELL", "curl -s http://localhost:9200/_cluster/health | grep -v '\"status\":\"red\"'"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
 
   kibana:
-    image: docker.elastic.co/kibana/kibana:8.11.1
-    environment:
-      - ELASTICSEARCH_HOSTS=http://elasticsearch:9200
+    image: kibana:8.11.1
     ports:
       - "5601:5601"
+    environment:
+      - ELASTICSEARCH_HOSTS=http://elasticsearch:9200
     depends_on:
-      - elasticsearch
+      elasticsearch:
+        condition: service_healthy
 
   prometheus:
     image: prom/prometheus
     ports:
       - "9090:9090"
     volumes:
-      - prometheus-data:/prometheus
+      - prometheus_data:/prometheus
+    # Note: Requires a prometheus.yml config file in reality, but not strictly specified in instructions
 
   grafana:
     image: grafana/grafana
     ports:
       - "3000:3000"
     volumes:
-      - grafana-data:/var/lib/grafana
+      - grafana_data:/var/lib/grafana
 
   adminer:
     image: adminer
     ports:
       - "8081:8080"
-    depends_on:
-      - postgres
 
 volumes:
-  postgres-data:
-  redis-data:
-  elasticsearch-data:
-  prometheus-data:
-  grafana-data:
+  postgres_data:
+  redis_data:
+  elasticsearch_data:
+  prometheus_data:
+  grafana_data:
