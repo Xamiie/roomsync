@@ -1,14 +1,25 @@
 spring:
-  datasource:
-    url: jdbc:tc:postgresql:16:///roomsync
-    driver-class-name: org.testcontainers.jdbc.ContainerDatabaseDriver
+  config:
+    activate:
+      on-profile: test
+  jpa:
+    hibernate:
+      ddl-auto: validate
   flyway:
     enabled: true
-
-sentry:
-  enabled: false
+    baseline-on-migrate: true
+    baseline-version: "0"
 
 logging:
   level:
     root: WARN
-    com.roomsync: INFO
+    com.roomsync: WARN
+    org.springframework: WARN
+    org.hibernate: WARN
+
+sentry:
+  dsn: "" # Disabled for test
+
+springdoc:
+  swagger-ui:
+    enabled: false

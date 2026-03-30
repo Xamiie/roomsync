@@ -5,8 +5,10 @@ import org.springframework.modulith.core.ApplicationModules;
 
 class ModularityTests {
 
-	@Test
-	void verifiesModularStructure() {
-		ApplicationModules.of(RoomSyncApplication.class).verify();
-	}
+    ApplicationModules modules = ApplicationModules.of(RoomSyncApplication.class);
+
+    @Test
+    void verifyModularity() {
+        modules.verify();
+    }
 }

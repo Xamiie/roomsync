@@ -4,55 +4,95 @@ server:
 spring:
   application:
     name: roomsync
+  modulith:
+    events:
+      publication-registry:
+        type: jdbc
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/roomsync}
+    username: ${DB_USERNAME:roomsync_user}
+    password: ${DB_PASSWORD:roomsync_password}
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
   jpa:
-    open-in-view: false
     hibernate:
       ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+  elasticsearch:
+    uris: ${ELASTICSEARCH_URIS:http://localhost:9200}
   flyway:
     enabled: true
     locations: classpath:db/migration
     baseline-on-migrate: true
+    baseline-version: "0"
 
+# Application Specific Properties
+app:
+  auth:
+    access-token-expiry-minutes: 15
+    refresh-token-expiry-days: 30
+    otp-ttl-minutes: 15
+    reset-ttl-minutes: 10
+    max-login-attempts: 5
+    lockout-duration-minutes: 15
+    max-resend-attempts: 3
+  rate-limit:
+    login-max-requests: 5
+    login-window-minutes: 15
+    register-max-requests: 3
+    register-window-minutes: 60
+    api-max-requests: 100
+    api-window-seconds: 60
+    search-max-requests: 30
+    search-window-seconds: 60
+    browse-max-requests: 60
+    browse-window-seconds: 60
+  pagination:
+    default-page-size: 20
+    max-page-size: 100
+  boost:
+    boost-duration-days: 7
+    basic-monthly-credits: 1
+    pro-monthly-credits: 3
+  listing:
+    expiry-days: 60
+    free-max-listings: 1
+    basic-max-listings: 5
+    max-images: 10
+    max-amenities: 20
+
+# Actuator
 management:
   endpoints:
     web:
       exposure:
         include: health,info,prometheus
+  endpoint:
+    health:
+      show-details: always
   metrics:
     tags:
       application: ${spring.application.name}
 
+# OpenAPI / Swagger
 springdoc:
   api-docs:
-    path: /api-docs
+    path: /v3/api-docs
   swagger-ui:
     path: /swagger-ui.html
-  info:
-    title: RoomSync API
-    version: 1.0.0
+  show-actuator: true
 
-jwt:
-  access-token:
-    expiration-minutes: 15
-  refresh-token:
-    expiration-days: 30
-
-app:
-  security:
-    otp-ttl-minutes: 15
-    password-reset-ttl-minutes: 10
-    login-lockout-minutes: 15
-    login-max-attempts: 5
-    rate-limit:
-      login:
-        requests: 5
-        minutes: 15
-      register:
-        requests: 3
-        hours: 1
-      api:
-        requests: 100
-        minutes: 1
-      search:
-        requests: 30
-        minutes: 1
+# ShedLock default configuration
+shedlock:
+  defaultLockAtMostFor: PT10M
